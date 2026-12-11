@@ -1,0 +1,37 @@
+todo:
+1、tx082.ui中未使用到的内容(隐藏的text框、按钮等ui组件)移除,在后续需要将现有的ui界面重新布局
+2、修改tx082.cpp、ipset.cpp、iperfsetform.cpp(注意保持注释风格一致)中的
+    /*界面自适应:获取屏幕分辨率*/
+    QDesktopWidget *widget = QApplication::desktop();
+    int desktopW = widget->width();
+    int desktopH = widget->height();
+#if 0
+    qDebug()<<"widget->width():"<<desktopW<<" widget->height():"<<desktopH;
+#endif
+    m_rect = this->geometry();
+    m_font = this->font();
+    scalew = static_cast<double>(desktopW) / 1920.0;
+    scaleh = static_cast<double>(desktopH) / 1080.0;
+    this->setFixedSize(static_cast<int>(m_rect.width()*scalew),static_cast<int>(m_rect.height()*scaleh));
+    /*计算文字缩放比*/
+    double dpi = QGuiApplication::primaryScreen()->logicalDotsPerInch()/96;
+    fontscale = scalew > scaleh ? scaleh : scalew;
+    /*屏幕缩放比例不是100%，文字比例*(1.0 / dpi)*/
+    if(dpi != 1.0)
+    {
+        fontscale*= (1.0 / dpi);
+    }
+    FindWidgetAllChildren();
+修改并调整为自适应中心区域而不是全屏类似于一个回字，中间的口。
+ui界面中的按钮啥的可能也需要自适应比例且重新布局
+
+3、修复点击ipset界面之后关闭，显示界面全灰的bug
+
+追加思路设计：
+1、之前是全屏显示，我现在只需要在中间显示(原来是回字外面的口，现在改成内部的口)
+2、确定无用可以删
+3、不是带宽bug，是点击ip设置按钮之后,设置界面弹出，然后界面显示全灰且整个软件卡死的bug
+直接在F:\Project-LQQ\gkrc_project\tx089\qt_project\init_project\gkrc_tx082-20260614_2\gkrc_tx082
+目录下进行删除和修改，先给出方案来确定。
+
+

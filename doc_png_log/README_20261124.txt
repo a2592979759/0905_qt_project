@@ -1,0 +1,11 @@
+不需要的ui删除关联的.ui .c .h及相关调用,不需要的ui为：
+1、devctrlform.ui
+2、recommendfreqselect.ui
+3、selecttargetnodeform.ui
+4、sendlocalnodeinfoform.ui
+5、spectrummonitorform.ui
+6、testform.ui
+7、topologicalform.ui
+保持其他ui界面正常(可适当调整界面)、仅移除上述内容以及功能调用,以及耦合的部分
+直接在F:\Project-LQQ\gkrc_project\tx089\qt_project\init_project\gkrc_tx082-20260614_2\gkrc_tx082
+目录下进行删除和修改，先给出方案来确定。

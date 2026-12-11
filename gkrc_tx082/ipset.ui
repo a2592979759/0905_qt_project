@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ipSet</class>
+ <widget class="QDialog" name="ipSet">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>560</width>
+    <height>359</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">#ipSet{background-color: #2E3A2F;}</string>
+  </property>
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>560</width>
+     <height>54</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>苹方 粗体</family>
+     <pointsize>16</pointsize>
+     <weight>50</weight>
+     <bold>false</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: #4A6B3F;
+color:#E6F0E0;</string>
+   </property>
+   <property name="text">
+    <string>IP设置</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_2">
+   <property name="geometry">
+    <rect>
+     <x>50</x>
+     <y>112</y>
+     <width>181</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>苹方 粗体</family>
+     <pointsize>12</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color:#E6F0E0;</string>
+   </property>
+   <property name="text">
+    <string>设备IP：</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="cancel_btn">
+   <property name="geometry">
+    <rect>
+     <x>70</x>
+     <y>290</y>
+     <width>137</width>
+     <height>36</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>微软雅黑</family>
+     <pointsize>14</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: #4A6B3F;
+color:#E6F0E0;
+border-radius: 2px;
+border: 1px solid #6B8C5F;</string>
+   </property>
+   <property name="text">
+    <string>取消</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="confirm_btn">
+   <property name="geometry">
+    <rect>
+     <x>320</x>
+     <y>290</y>
+     <width>137</width>
+     <height>36</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>微软雅黑</family>
+     <pointsize>14</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: #4A6B3F;
+color:#E6F0E0;
+border-radius: 2px;
+border: 1px solid #6B8C5F;</string>
+   </property>
+   <property name="text">
+    <string>确认</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="sendIP_txt">
+   <property name="geometry">
+    <rect>
+     <x>250</x>
+     <y>112</y>
+     <width>272</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>苹方 粗体</family>
+     <pointsize>12</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color: #C8DCC0;
+padding-left:10px;
+background-color: #3A4A3B;
+border: 1px solid #6B8C5F;</string>
+   </property>
+   <property name="text">
+    <string>192.168.1.99</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="receiveIP_txt">
+   <property name="geometry">
+    <rect>
+     <x>250</x>
+     <y>64</y>
+     <width>272</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>苹方 粗体</family>
+     <pointsize>12</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color: #C8DCC0;
+padding-left:10px;
+background-color: #3A4A3B;
+border: 1px solid #6B8C5F;</string>
+   </property>
+   <property name="text">
+    <string>192.168.1.2</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_3">
+   <property name="geometry">
+    <rect>
+     <x>50</x>
+     <y>64</y>
+     <width>181</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>苹方 粗体</family>
+     <pointsize>12</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color:#E6F0E0;</string>
+   </property>
+   <property name="text">
+    <string>本机IP：</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="ctrlInfoPort_txt">
+   <property name="geometry">
+    <rect>
+     <x>250</x>
+     <y>164</y>
+     <width>272</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>苹方 粗体</family>
+     <pointsize>12</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color: #C8DCC0;
+padding-left:10px;
+background-color: #3A4A3B;
+border: 1px solid #6B8C5F;</string>
+   </property>
+   <property name="text">
+    <string>62451</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_4">
+   <property name="geometry">
+    <rect>
+     <x>50</x>
+     <y>164</y>
+     <width>181</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>苹方 粗体</family>
+     <pointsize>12</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color:#E6F0E0;</string>
+   </property>
+   <property name="text">
+    <string>控制消息Port：</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="dataPort_txt">
+   <property name="geometry">
+    <rect>
+     <x>250</x>
+     <y>212</y>
+     <width>272</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>苹方 粗体</family>
+     <pointsize>12</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color: #C8DCC0;
+padding-left:10px;
+background-color: #3A4A3B;
+border: 1px solid #6B8C5F;</string>
+   </property>
+   <property name="text">
+    <string>62452</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_5">
+   <property name="geometry">
+    <rect>
+     <x>50</x>
+     <y>212</y>
+     <width>181</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>苹方 粗体</family>
+     <pointsize>12</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color:#E6F0E0;</string>
+   </property>
+   <property name="text">
+    <string>业务数据Port：</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="close_btn">
+   <property name="geometry">
+    <rect>
+     <x>511</x>
+     <y>7</y>
+     <width>38</width>
+     <height>38</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: #4A6B3F;
+border:none;</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="icon">
+    <iconset resource="image.qrc">
+     <normaloff>:/image/close.png</normaloff>:/image/close.png</iconset>
+   </property>
+  </widget>
+ </widget>
+ <resources>
+  <include location="image.qrc"/>
+ </resources>
+ <connections/>
+</ui>
